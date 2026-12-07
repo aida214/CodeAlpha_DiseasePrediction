@@ -61,7 +61,7 @@ The project focuses on identifying patterns in patient health data and predictin
 
 **Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, XGBoost.
 
-**Project Repository:** [Disease Prediction from Medical Data](ADD_DISEASE_PROJECT_LINK)
+**Project Repository:** [Disease Prediction from Medical Data]
 
 ---
 
@@ -99,7 +99,7 @@ The project explores two different approaches:
 
 The WavLM-based approach achieved better performance on the unseen-speaker test set.
 
-**Project Repository:** [Speech Emotion Recognition](ADD_SPEECH_PROJECT_LINK)
+**Project Repository:** [Speech Emotion Recognition] 
 
 ---
 
